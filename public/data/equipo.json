@@ -1,0 +1,24 @@
+[
+
+  {  "id": 1,
+    "nombre" :"Carlos",
+    "email": "cosme@fulanito.com",
+    "puesto": "mercadeo",
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDfKoICR32S0W4pXqsJjwBw5u_mDEmL-8331xbRhhi5w&s=10"
+
+  },
+  {  "id": 2,
+    "nombre" :"Adrian",
+    "email": "adrian@fulanito.com",
+    "puesto": "mercadeo",
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwgkMG5aqIO33nVQjXQO5RBe0UcIn8Z3zn-ZDHhi2cZg&s=10"
+
+  },
+  {  "id": 3,
+    "nombre" :"Pablo",
+    "email": "pablo@fulanito.com",
+    "puesto": "mercadeo",
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnDVaCU5tIwJJO9TqEe2CdN8iKKzzT_BeNDgeM53Ofmw&s=10"
+
+  }]
+

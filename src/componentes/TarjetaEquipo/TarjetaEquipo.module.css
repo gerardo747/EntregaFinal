@@ -27,15 +27,6 @@
     padding: 20px;
 }
 
-.stock {
-    color: #0a56c9;
-    font-size: 15px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 8px;
-}
-
 .nombre {
     color: #4b2338;
     font-size: 24px;
@@ -45,40 +36,24 @@
     margin-bottom: 12px;
 }
 
-.precio {
+.puesto {
     color: #7b2d46;
-    font-size: 21px;
+    font-size: 18px;
     font-weight: 700;
-    margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
-.tarjeta .boton {
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 8px;
-    background-color:
-        #7b2d46;
-    color: #ffffff;
-    font-family: var(--fuente-texto);
+.email {
+    color: #555555;
     font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.3s ease,
-        transform 0.2s ease;
-}
-
-.tarjeta .boton:hover {
-    background-color: #542036;
-    transform: translateY(-2px);
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
 }
 
 @media (max-width: 400px) {
     .tarjeta {
         width: 100%;
     }
-
 
     .imagen {
         height: 230px;
@@ -92,4 +67,3 @@
         font-size: 21px;
     }
 }
-

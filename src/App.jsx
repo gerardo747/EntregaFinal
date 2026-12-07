@@ -1,55 +1,82 @@
-import './App.css';
-import { Layout } from './componentes/Layout/Layout';
-import TarjetaProducto from './componentes/TarjetaProducto/TarjetaProducto';
+// import './App.css';
 
+import { Layout } from "./componentes/Layout/Layout"
+
+import ItemListContainer from './componentes/ItemListContainer/ItemsListContainers';
+// import FormularioProducto from "../src/componentes/FormularioProducto/FormularioProducto"
+
+// import Footer from './componentes/Footer/Footer';
+import FormularioContainer from './componentes/FormularioContainer/FormularioContainer';
+
+import { Routes, Route } from 'react-router-dom';
+import EquipoContainer from "./componentes/EquipoContainer/EquipoContainer";
+import ItemDetalle from "./componentes/ItemDetalle/ItemDetalle";
+import Cart from "./componentes/Cart/Cart";
+ import Gestion from "./componentes/Gestion/Gestion";
 
 function App() {
+
   return (
-    <Layout>
-    <section className="bienvenida">
+
+    // <Layout>
+
+    //   <h1>Nuestros productos</h1>
+    //   <ItemListContainer />
+
+    //   <FormularioContainer />
+
+    // </Layout>
 
 
-    <h2>
-      Productos informaticos
-    </h2>
+//----------------------------------------------------------------
 
-    <p>
-      Ofertas de la semana
-    </p>
-
-
-    </section>
-    
-    <section className="productos">
+    <Routes>
      
-     <TarjetaProducto
-      imagen={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShOn2inoInO89P3fH0vTTK854pwA66pc02_0Hpk4kkdw&s=10"}
-      nombre={"Computrosca"}
-      precio={185000}
-      stock={15}
-      ></TarjetaProducto>
-
-   <TarjetaProducto
-      imagen={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShOn2inoInO89P3fH0vTTK854pwA66pc02_0Hpk4kkdw&s=10"}
-      nombre={"Computrosca"}
-      precio={185000}
-     stock={15}
-      ></TarjetaProducto>
-      
-   <TarjetaProducto
-      imagen={"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShOn2inoInO89P3fH0vTTK854pwA66pc02_0Hpk4kkdw&s=10"}
-      nombre={"Computrosca"}
-      precio={185000}
-      stock={15}
-      ></TarjetaProducto>
+     <Route path= '/'  element={<Layout/>} >  
+  
+ <Route
+    path='/'
+   
+    element={<h1>Inicio</h1>} 
+    
+    />
 
 
 
 
-    </section>
+     <Route
+    path='/productos'
+   
+    element={<ItemListContainer/>} 
+    
+    />
+    <Route
+    path='/nosotros'
+    element={<EquipoContainer/>}
+    
+    />
+     <Route
+    path='/gestion'
+    element={<Gestion/>}
+    
+    />
+
+    <Route path ="*" element={<h1>No es por ahi... selecciona algun link de arriba.</h1>} />
 
 
-    </Layout>
-  );
+
+     <Route    path ='/productos/:id' element={<ItemDetalle/>} />
+    
+     <Route
+       path = '/carrito'
+       element ={<Cart/>} />
+    
+  </Route>
+     
+    </Routes>);
+
+
 }
+
 export default App;
+

@@ -1,42 +1,54 @@
-import Styles from "./Header.module.css"
 
-function Header() {  
-    return (  
-        <header className={Styles.header }>  
-            <h1 className={Styles.header }>Computers K62</h1>  
-            
+import { Link } from "react-router-dom";
+import Styles from "./Header.module.css";
+import { useCart } from "../../context/CartContext";
 
-        <nav className={Styles.nav}>
-            <a href="#" className={Styles.enlace }>Inicio</a>
-             <a href="#" className={Styles.enlace  }>Productos</a>
-             <a href="#" className={Styles.enlace }>Nosotros</a>
-            <a href="#" className={Styles.enlace }>Contacto</a>
-            <a href="#" className={Styles.boton }>🛒 Carrito</a>
-        </nav>
-        </header>  
-    );  
-}  
-export default Header;
+function Header() {
 
+    const { getCartQuantity } = useCart();
 
-/* .nav{X
-    display: dlex;
-    align-items:center;
-    gap: 25px;
+    const totalItems = getCartQuantity();
+
+    return (
+
+        <header className={Styles.header}>
+
+            <h1 className={Styles.header}>
+                Computers K62
+            </h1>
+
+            <nav className={Styles.nav}>
+
+                <Link to="/" className={Styles.enlace}>
+                    Inicio
+                </Link>
+
+                <Link to="/productos" className={Styles.enlace}>
+                    Productos
+                </Link>
+
+                <Link to="/nosotros" className={Styles.enlace}>
+                    Nosotros
+                </Link>
+
+                <Link to="/gestion" className={Styles.enlace}>
+                    Gestion de Productos
+                </Link>
+
+                <Link to="/" className={Styles.enlace}>
+                    Login
+                </Link>
+
+                <Link to="/carrito" className={Styles.boton}>
+                    🛒 Carrito
+                    {totalItems > 0 && <span>{totalItems}</span>}
+                </Link>
+
+            </nav>
+
+        </header>
+
+    );
 }
 
-
-.enlace{
-    color: brown;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-} */
-
-    // style={{ 
-    //         backgroundColor: "#8DE2D6",
-    //          padding: "10px",
-    //           textAlign: "center",
-    //            color: "white" 
-    //         }
-    //            }
+export default Header;

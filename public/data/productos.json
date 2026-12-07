@@ -1,0 +1,50 @@
+
+
+
+
+[
+
+  {  "id": 1,
+    "nombre" :"Teclado mecanico",
+    "precio": 152000,
+    "stock": 22,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqGyDXz98kwYFr8wmZPHB2kgIY6HRs0O53jPP-HcYbQA&s=10",
+    "destacado": false,
+    "detalles": "Marca Red Dragon, Incluye teclas de repuesto y pinza para cambiar el repuesto"
+    
+    },
+
+  {  "id": 2,
+    "nombre": "Monitor 120HZ",
+    "precio": 320000,
+    "stock": 35,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUpHHvBjfyoOuHrGiH1XGzevayigPIBaAQlTaF5tFjw&s=10",
+    "destacado": false,
+    "detalles": "Monitor de 24 pulgadas apto para juegos 4k entradas: HDMI y Display port."
+    
+    },
+
+   {  "id": 3,
+    "nombre": "Procesador i3",
+    "precio": 120000,
+    "stock": 42,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy_C7zET1oTN_JJejsvHDW96aPy4ivXfrvO379OMjM_w&s",
+        "destacado": false,
+    "detalles": "Marca intel de decima generacion, no incluye video onboard."
+
+    
+    },
+    {  "id": 4,
+    "nombre": "Placa de video",
+    "precio": 520000,
+    "stock": 57,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmYTrH3BZ9-YgiD1-m7Ob37W0oyfqfE0uiXeQfx9rDQ&s=10",
+        "destacado": false,
+    "detalles": "Placa de video AMD compatible con la mayoria de los juegos actuales."
+
+    
+    }
+
+    
+  ]
+
